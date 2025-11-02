@@ -4,11 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-    base: "/Digiland/",
-  plugins: [
-    
-    tailwindcss(),
-    react()
-
-  ],
+  plugins: [tailwindcss(), react()],
+  base: "/prj-Digiland",
 })
